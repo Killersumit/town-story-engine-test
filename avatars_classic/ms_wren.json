@@ -1,0 +1,20 @@
+{
+  "name": "ms_wren",
+  "role": "librarian",
+  "height": 1.16,
+  "body_colors": {
+    "head": "#7D4E38",
+    "torso": "#7D4E38",
+    "left_arm": "#7D4E38",
+    "right_arm": "#7D4E38",
+    "left_leg": "#7D4E38",
+    "right_leg": "#7D4E38"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    128298734834502,
+    119832331190827
+  ],
+  "shirt": 124135462804070,
+  "pants": 6471172117
+}

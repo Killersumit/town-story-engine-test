@@ -1,0 +1,19 @@
+{
+  "name": "sam",
+  "role": "custom street kid",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    117589005601161
+  ],
+  "shirt": 89605637290692,
+  "pants": 6859105348
+}

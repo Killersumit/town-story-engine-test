@@ -1,0 +1,19 @@
+{
+  "name": "lucas_flannel",
+  "role": "outdoorsy neighbor",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    15010679349
+  ],
+  "shirt": 120383852083669,
+  "pants": 79441753335144
+}

@@ -1,0 +1,19 @@
+{
+  "name": "lena",
+  "role": "Lena, mother in a soaked yellow coat",
+  "height": 1.14,
+  "body_colors": {
+    "head": "#E8BE9E",
+    "torso": "#E8BE9E",
+    "left_arm": "#E8BE9E",
+    "right_arm": "#E8BE9E",
+    "left_leg": "#E8BE9E",
+    "right_leg": "#E8BE9E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10154313766
+  ],
+  "shirt": "/home/killersumit1191/Ice-Water/hahah/town-story-engine/avatars_classic/lena_yellow_coat.png",
+  "pants": "/home/killersumit1191/Ice-Water/hahah/town-story-engine/avatars_classic/lena_pants.png"
+}

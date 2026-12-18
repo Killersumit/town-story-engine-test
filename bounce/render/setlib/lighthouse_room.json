@@ -1,0 +1,9 @@
+{
+  "use": "inside the lighthouse keeper's octagonal stone watch room, wooden desk and chair, winding wooden stairs, heavy storm door, shelf with old books, warm wall lanterns",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-10, -8, 10, 8],
+  "lanes": [],
+  "spots": []
+}

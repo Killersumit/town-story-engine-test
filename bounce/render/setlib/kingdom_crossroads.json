@@ -1,0 +1,19 @@
+{
+  "use": "medieval kingdom crossroads plaza with cobblestone lanes, timber cottages, central Keeper statue pedestal, wildflowers, market stalls, lantern posts, and towering Mount Solis behind the valley",
+  "look": "kingdom_day",
+  "surface": "concrete",
+  "ambience": "park",
+  "extras": [
+    "villager_bram",
+    "villager_greta",
+    "blacksmith_tor",
+    "mage_lyra",
+    "knight_rowan",
+    "royal_guard",
+    "rogue_kaelen",
+    "paladin_aurelius"
+  ],
+  "stage": [-16, -9, 16, 10],
+  "lanes": [[-50, 7.5, 50, 7.5], [-50, -13.0, 50, -13.0]],
+  "spots": [[-11.0, 2.5, 130], [11.0, 2.5, -130], [-13.0, -7.5, 45], [13.0, -7.5, -45]]
+}

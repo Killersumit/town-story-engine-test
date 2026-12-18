@@ -1,0 +1,8 @@
+Asset ID: monastery_stone_floor
+Title: Monastery Stone Floor
+Kind: flagstone
+Author(s): Amal Kumar
+Source: Poly Haven (https://polyhaven.com/a/monastery_stone_floor)
+Resolution: 1K JPG (diffuse.jpg, rough.jpg, nor_gl.jpg)
+"license": "CC0"
+License URL: https://polyhaven.com/license

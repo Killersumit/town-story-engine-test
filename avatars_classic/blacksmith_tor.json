@@ -1,0 +1,20 @@
+{
+  "name": "blacksmith_tor",
+  "role": "Tor, master forge blacksmith of the Anvil Hall",
+  "height": 1.22,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    17813913865,
+    104044309569799
+  ],
+  "shirt": 81289517033314,
+  "pants": 138343295591577
+}

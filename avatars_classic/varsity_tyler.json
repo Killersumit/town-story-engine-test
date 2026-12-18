@@ -1,0 +1,19 @@
+{
+  "name": "varsity_tyler",
+  "role": "varsity athlete",
+  "height": 1.06,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    7067611419
+  ],
+  "shirt": 11630459626,
+  "pants": 9833534877
+}

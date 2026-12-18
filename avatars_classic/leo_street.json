@@ -1,0 +1,20 @@
+{
+  "name": "leo_street",
+  "role": "streetwear kid",
+  "height": 1.03,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    18221928871,
+    7243181589
+  ],
+  "shirt": 117681704458788,
+  "pants": 81735578401769
+}

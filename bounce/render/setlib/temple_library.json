@@ -1,0 +1,15 @@
+{
+  "use": "candlelit medieval temple sanctuary & stone library with oak study table, worn bookshelves, tall bronze candelabra, Gothic stone window opening onto twilight sky, and hanging iron lantern chandelier",
+  "look": "temple_interior",
+  "surface": "tile",
+  "ambience": "house",
+  "extras": [
+    "mage_lyra",
+    "paladin_aurelius",
+    "knight_rowan",
+    "villager_greta"
+  ],
+  "stage": [-10, -7, 10, 8],
+  "lanes": [],
+  "spots": [[-7.2, 2.5, 140], [7.2, 2.5, -140]]
+}

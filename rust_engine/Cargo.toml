@@ -1,0 +1,18 @@
+[package]
+name = "tse-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Fast native Rust engine for Town Story Engine (non-Blender pipeline: grading, captions, sheets, QC, foley, audio mixing, CLI)"
+
+[[bin]]
+name = "tse-rs"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+hound = "3.5"
+image = "0.25"
+rayon = "1.12"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+swash = "0.2"

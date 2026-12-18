@@ -1,0 +1,19 @@
+{
+  "name": "sea_walker",
+  "role": "Eerie sea-soaked dead walker from the surf",
+  "height": 1.08,
+  "body_colors": {
+    "head": "#8ea4b0",
+    "torso": "#8ea4b0",
+    "left_arm": "#8ea4b0",
+    "right_arm": "#8ea4b0",
+    "left_leg": "#8ea4b0",
+    "right_leg": "#8ea4b0"
+  },
+  "face": "avatars_classic/sea_walker_face.png",
+  "accessories": [
+    78195816190825
+  ],
+  "shirt": "/home/killersumit1191/Ice-Water/hahah/town-story-engine/avatars_classic/sea_walker_shirt.png",
+  "pants": "/home/killersumit1191/Ice-Water/hahah/town-story-engine/avatars_classic/sea_walker_pants.png"
+}

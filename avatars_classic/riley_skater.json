@@ -1,0 +1,20 @@
+{
+  "name": "riley_skater",
+  "role": "skater student",
+  "height": 1.02,
+  "body_colors": {
+    "head": "#A9714B",
+    "torso": "#A9714B",
+    "left_arm": "#A9714B",
+    "right_arm": "#A9714B",
+    "left_leg": "#A9714B",
+    "right_leg": "#A9714B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    7217629157,
+    75709791252749
+  ],
+  "shirt": 75485646045229,
+  "pants": 11656501229
+}

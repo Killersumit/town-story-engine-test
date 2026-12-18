@@ -1,0 +1,19 @@
+{
+  "name": "tessa",
+  "role": "Kip's best friend in red star hoodie",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    6794704014
+  ],
+  "shirt": "/home/killersumit1191/Ice-Water/hahah/town-story-engine/avatars_classic/tessa_hoodie.png",
+  "pants": 6148824386
+}

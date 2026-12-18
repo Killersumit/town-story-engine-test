@@ -1,0 +1,9 @@
+{
+  "use": "nighttime coastal island village, stone cottages with shut curtains, cobblestone lane, wooden pier, distant lighthouse on headland",
+  "look": "night",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-14, -6, 14, 6],
+  "lanes": [],
+  "spots": []
+}

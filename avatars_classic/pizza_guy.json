@@ -1,0 +1,20 @@
+{
+  "name": "pizza_guy",
+  "role": "pizza delivery guy with a long beard (the maze)",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#E0AC69",
+    "torso": "#E0AC69",
+    "left_arm": "#E0AC69",
+    "right_arm": "#E0AC69",
+    "left_leg": "#E0AC69",
+    "right_leg": "#E0AC69"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    18822485241,
+    18612807700
+  ],
+  "shirt": 12253098942,
+  "pants": 6449310845
+}

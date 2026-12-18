@@ -1,0 +1,20 @@
+{
+  "name": "jun_artist",
+  "role": "art student",
+  "height": 1.04,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    7028709296,
+    15931940246
+  ],
+  "shirt": 122793986355612,
+  "pants": 105716290843512
+}

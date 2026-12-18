@@ -1,0 +1,20 @@
+{
+  "name": "lunchlady",
+  "role": "lunch lady",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    12316320068,
+    14770789212
+  ],
+  "shirt": 97130073388335,
+  "pants": 125225331709122
+}

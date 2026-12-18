@@ -1,0 +1,21 @@
+{
+  "name": "coach_davis",
+  "role": "gym coach",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    6712905660,
+    18891114867,
+    12708668726
+  ],
+  "shirt": 3560644707,
+  "pants": 17420241898
+}

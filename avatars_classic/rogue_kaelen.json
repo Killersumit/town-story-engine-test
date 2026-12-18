@@ -1,0 +1,20 @@
+{
+  "name": "rogue_kaelen",
+  "role": "Kaelen, hooded shadow scout of the Whispering Woods",
+  "height": 1.06,
+  "body_colors": {
+    "head": "#D9A782",
+    "torso": "#D9A782",
+    "left_arm": "#D9A782",
+    "right_arm": "#D9A782",
+    "left_leg": "#D9A782",
+    "right_leg": "#D9A782"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    88474032063774,
+    13645347891
+  ],
+  "shirt": 90016421265635,
+  "pants": 122980210195049
+}

@@ -1,0 +1,20 @@
+{
+  "name": "tam",
+  "role": "Grandfather Tam, old lighthouse keeper",
+  "height": 1.12,
+  "body_colors": {
+    "head": "#EAB892",
+    "torso": "#EAB892",
+    "left_arm": "#EAB892",
+    "right_arm": "#EAB892",
+    "left_leg": "#EAB892",
+    "right_leg": "#EAB892"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    74671705389941,
+    17844708555
+  ],
+  "shirt": "/home/killersumit1191/Ice-Water/hahah/town-story-engine/avatars_classic/tam_coat.png",
+  "pants": "/home/killersumit1191/Ice-Water/hahah/town-story-engine/avatars_classic/tam_pants.png"
+}

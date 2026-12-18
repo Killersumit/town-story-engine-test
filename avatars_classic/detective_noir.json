@@ -1,0 +1,20 @@
+{
+  "name": "detective_noir",
+  "role": "detective",
+  "height": 1.18,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    18342579365,
+    11537656709
+  ],
+  "shirt": 9917435436,
+  "pants": 101308861814298
+}

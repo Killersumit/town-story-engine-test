@@ -1,0 +1,19 @@
+{
+  "name": "town_kid_a",
+  "role": "Medieval village boy (~8-10yo)",
+  "height": 0.88,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    3814456274
+  ],
+  "shirt": 6492981977,
+  "pants": 125195172
+}

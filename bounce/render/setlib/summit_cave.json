@@ -1,0 +1,13 @@
+{
+  "use": "dark basalt summit cave sanctuary enclosing a wide crater hearth with cold sapphire cavern rim, ancient stone columns, wall torches, and twilight cave mouth entrance",
+  "look": "summit_cave",
+  "surface": "concrete",
+  "ambience": "night",
+  "extras": [
+    "knight_rowan",
+    "paladin_aurelius"
+  ],
+  "stage": [-12, 4, 12, 14],
+  "lanes": [],
+  "spots": [[-8.5, 8.5, 160], [8.5, 8.5, -160]]
+}

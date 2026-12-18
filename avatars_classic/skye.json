@@ -1,0 +1,20 @@
+{
+  "name": "skye",
+  "role": "influencer girl",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    17209496692,
+    13395037201
+  ],
+  "shirt": 13869312803,
+  "pants": 90818425581431
+}

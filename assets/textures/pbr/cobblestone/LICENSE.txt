@@ -1,0 +1,8 @@
+Asset ID: cobblestone_floor_08
+Title: Cobblestone Floor 08
+Kind: cobblestone
+Author(s): Rob Tuytel
+Source: Poly Haven (https://polyhaven.com/a/cobblestone_floor_08)
+Resolution: 1K JPG (diffuse.jpg, rough.jpg, nor_gl.jpg)
+"license": "CC0"
+License URL: https://polyhaven.com/license

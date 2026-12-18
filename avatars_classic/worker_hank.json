@@ -1,0 +1,21 @@
+{
+  "name": "worker_hank",
+  "role": "construction worker",
+  "height": 1.22,
+  "body_colors": {
+    "head": "#D49B72",
+    "torso": "#D49B72",
+    "left_arm": "#D49B72",
+    "right_arm": "#D49B72",
+    "left_leg": "#D49B72",
+    "right_leg": "#D49B72"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14449272604,
+    13381126790,
+    14354609894
+  ],
+  "shirt": 76336469011838,
+  "pants": 17688185134
+}

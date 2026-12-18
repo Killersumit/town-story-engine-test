@@ -1,0 +1,19 @@
+{
+  "name": "royal_guard",
+  "role": "Captain of the Royal Crimson Guard",
+  "height": 1.22,
+  "body_colors": {
+    "head": "#A9714B",
+    "torso": "#A9714B",
+    "left_arm": "#A9714B",
+    "right_arm": "#A9714B",
+    "left_leg": "#A9714B",
+    "right_leg": "#A9714B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    16259978765
+  ],
+  "shirt": 134887766338011,
+  "pants": 113784455665977
+}

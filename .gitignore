@@ -1,0 +1,22 @@
+# your private stuff
+keys.env
+settings.json
+# made while rendering
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+bounce/clips/*/
+!bounce/clips/.keep
+bounce/out/
+cast_lineup.png
+*.log
+
+# local environments, build targets, caches, and packaging artifacts
+.venv/
+dist/
+rust_engine/target/
+assets/cache/
+
+# your own recording notes
+FILMING_NOTES.md

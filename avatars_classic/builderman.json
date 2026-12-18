@@ -1,0 +1,19 @@
+{
+  "name": "builderman",
+  "role": "copied from builderman",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#FDEA8D",
+    "torso": "#FFAF00",
+    "left_arm": "#1B2A35",
+    "right_arm": "#1B2A35",
+    "left_leg": "#1B2A35",
+    "right_leg": "#1B2A35"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    1080951
+  ],
+  "shirt": null,
+  "pants": null
+}

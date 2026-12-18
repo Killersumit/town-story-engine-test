@@ -1,0 +1,19 @@
+{
+  "name": "maya_denim",
+  "role": "teen in denim jacket",
+  "height": 1.02,
+  "body_colors": {
+    "head": "#A0704B",
+    "torso": "#A0704B",
+    "left_arm": "#A0704B",
+    "right_arm": "#A0704B",
+    "left_leg": "#A0704B",
+    "right_leg": "#A0704B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14156861847
+  ],
+  "shirt": 6429363163,
+  "pants": 8293890394
+}

@@ -1,0 +1,15 @@
+{
+  "use": "high dusk mountain switchback trail winding above the valley mist, craggy stone boulders, alpine pines, flickering cairn torches, and summit cave arch above",
+  "look": "kingdom_dusk",
+  "surface": "concrete",
+  "ambience": "park",
+  "extras": [
+    "knight_rowan",
+    "paladin_aurelius",
+    "villager_bram",
+    "royal_guard"
+  ],
+  "stage": [-9, -5, 9, 6],
+  "lanes": [],
+  "spots": [[-6.5, 2.0, 150], [6.5, -2.0, -150]]
+}

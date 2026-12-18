@@ -1,0 +1,19 @@
+{
+  "name": "mason_cargo",
+  "role": "urban explorer",
+  "height": 1.12,
+  "body_colors": {
+    "head": "#6B4430",
+    "torso": "#6B4430",
+    "left_arm": "#6B4430",
+    "right_arm": "#6B4430",
+    "left_leg": "#6B4430",
+    "right_leg": "#6B4430"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    6410317194
+  ],
+  "shirt": 7153317578,
+  "pants": 6599045809
+}

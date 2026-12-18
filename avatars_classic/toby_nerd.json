@@ -1,0 +1,20 @@
+{
+  "name": "toby_nerd",
+  "role": "honor student",
+  "height": 0.98,
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    6902099726,
+    112740083461680
+  ],
+  "shirt": 15367966637,
+  "pants": 109010768000234
+}

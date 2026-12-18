@@ -1,0 +1,20 @@
+{
+  "name": "mechanic_beau",
+  "role": "auto mechanic",
+  "height": 1.18,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10987778238,
+    13381126790
+  ],
+  "shirt": 10822764215,
+  "pants": 88809144545984
+}

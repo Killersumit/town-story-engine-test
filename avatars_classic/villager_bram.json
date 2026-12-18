@@ -1,0 +1,20 @@
+{
+  "name": "villager_bram",
+  "role": "Bram, cheerful woodcutter of Oakhollow",
+  "height": 1.14,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    98588731108499,
+    76063180959275
+  ],
+  "shirt": 134438580348128,
+  "pants": 11141442758
+}

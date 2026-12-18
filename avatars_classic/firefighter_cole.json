@@ -1,0 +1,19 @@
+{
+  "name": "firefighter_cole",
+  "role": "firefighter",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#A0704B",
+    "torso": "#A0704B",
+    "left_arm": "#A0704B",
+    "right_arm": "#A0704B",
+    "left_leg": "#A0704B",
+    "right_leg": "#A0704B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14760528993
+  ],
+  "shirt": 133632782787564,
+  "pants": 14115159622
+}

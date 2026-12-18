@@ -1,0 +1,20 @@
+{
+  "name": "cyber_nova",
+  "role": "Nova, neon netrunner from Sector 9",
+  "height": 1.08,
+  "body_colors": {
+    "head": "#6B4430",
+    "torso": "#6B4430",
+    "left_arm": "#6B4430",
+    "right_arm": "#6B4430",
+    "left_leg": "#6B4430",
+    "right_leg": "#6B4430"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    5916731896,
+    17769081751
+  ],
+  "shirt": 137526412727568,
+  "pants": 85821929186504
+}

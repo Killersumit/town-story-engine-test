@@ -1,0 +1,19 @@
+{
+  "name": "knight_rowan",
+  "role": "Sir Rowan, steel-clad knight of the Iron Keep",
+  "height": 1.22,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    17674699987
+  ],
+  "shirt": 106411737497140,
+  "pants": 12778887374
+}

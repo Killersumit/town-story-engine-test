@@ -1,0 +1,19 @@
+{
+  "name": "sofia_summer",
+  "role": "sunny neighborhood teen",
+  "height": 1.04,
+  "body_colors": {
+    "head": "#D49B72",
+    "torso": "#D49B72",
+    "left_arm": "#D49B72",
+    "right_arm": "#D49B72",
+    "left_leg": "#D49B72",
+    "right_leg": "#D49B72"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    96111624606610
+  ],
+  "shirt": 87322014070892,
+  "pants": 109092053972199
+}
